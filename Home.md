@@ -11,6 +11,6 @@ The supported special symbols:
 \b Word limit 
 \B Any position except limit of the word
 
-![](https://1658a3bd693cbd2610644d5abe2a8ae84af18721.googledrive.com/host/0B4Q3U97fHTqINzFfajF6U21tQTQ/img/tReplace1.png)
-![](https://1658a3bd693cbd2610644d5abe2a8ae84af18721.googledrive.com/host/0B4Q3U97fHTqINzFfajF6U21tQTQ/img/tReplace2.png)
-![](https://1658a3bd693cbd2610644d5abe2a8ae84af18721.googledrive.com/host/0B4Q3U97fHTqINzFfajF6U21tQTQ/img/tReplace3.png)
+![](https://optiklab.github.io/blog/img/tReplace1.png)
+![](https://optiklab.github.io/blog/img/tReplace2.png)
+![](https://optiklab.github.io/blog/img/tReplace3.png)
